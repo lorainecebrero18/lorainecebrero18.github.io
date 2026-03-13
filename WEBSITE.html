@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Raine's Blog</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #f8f8f8;
+      color: #333;
+    }
+
+    header {
+      background-color: Black;
+      color: white;
+      padding: 40px 20px;
+      text-align: center;
+    }
+
+    header h1 {
+      margin-bottom: 10px;
+    }
+
+    nav {
+      background: #333;
+      text-align: center;
+      padding: 10px 0;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      color: #4a90e2;
+    }
+
+    .container {
+      max-width: 800px;
+      margin: 40px auto;
+      padding: 0 20px;
+    }
+
+    .blog-post {
+      background: white;
+      padding: 20px;
+      margin-bottom: 30px;
+      border-radius: 8px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+
+    .blog-post h2 {
+      color: Black;
+      margin-bottom: 10px;
+    }
+
+    .blog-post p {
+      line-height: 1.6;
+    }
+
+    .date {
+      font-size: 0.9em;
+      color: gray;
+      margin-bottom: 15px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #ddd;
+      margin-top: 40px;
+      font-size: 14px;
+    }
+
+    @media (max-width: 600px) {
+      header h1 {
+        font-size: 24px;
+      }
+      .blog-post h2 {
+        font-size: 20px;
+      }
+
+      .gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 15px;
+}
+
+.gallery img {
+  width: 100%;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Raine's Blog</h1>
+    <p>Here to share my life.</p>
+  </header>
+
+   <nav>
+  <a href="#">Home</a>
+  <a href="#about">About</a>
+  <a href="#gallery">Gallery</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+  <div>
+<div class="container" id="about">
+    <div class="blog-post">
+      <h2>About Me</h2>
+      <p>
+        Hi, I'm Raine — a student from Bacoor, Cavite. I love to write, explore ideas, and share stories about life, learning, and everything in between.
+        <br><br>
+        This website is my little corner of the internet where I share my projects, thoughts, and things I’m working on. Whether it’s experiments, tutorials, or personal insights, I enjoy building things that can help or inspire others.
+
+        Thanks for stopping by!
+      </p>
+    </div>
+  </div>
+  
+  
+  <div class="container">
+    <!-- Blog Post #1 -->
+    <div class="blog-post">
+      <h2>My Hobbies / Interest:</h2>
+      <div class="date">>_<</div>
+      <p>
+        I enjoy expressing myself through creativity and fun activities. I love singing and dancing because they allow me to share my energy and passion. I also enjoy photography, capturing special moments and beautiful scenes through my camera. In my free time, I like simple joys too—like enjoying my favorite fruit, strawberries.
+      </p>
+    </div>
+
+    <!-- Blog Post #2 -->
+    <div class="blog-post">
+      <h2>About Blog</h2>
+      <div class="date">>_<</div>
+      <p>
+        Blogging has always been a dream of mine. I want to express myself, connect with others, and document my personal growth over time. Writing helps me think clearly and reflect on what matters most.
+      </p>
+    </div>
+
+    <div class="container" id="gallery">
+  <div class="blog-post">
+    <h2>Gallery</h2>
+
+    <div class="gallery">
+      <img src="C:\Users\dianet\Downloads\PTs\PT1.jpg" alt="Gallery Image" width="700">
+      <img src="C:\Users\dianet\Downloads\PTs\PT2.jpg" alt="Gallery Image" width="700">
+      <img src="C:\Users\dianet\Downloads\PTs\PT3GRADESCEBRERO.png" alt="Gallery Image" width="700">
+      <img src="C:\Users\dianet\Downloads\PTs\PT4YapCebreroArrays.PNG" alt="Gallery Image" width="700">
+      <img src="C:\Users\dianet\Downloads\PTs\PT5CEBREROCS.png" alt="Gallery Image" width="700">
+      <img src="C:\Users\dianet\Downloads\PTs\PT6CEBREROYAP-LO.jpg" alt="Gallery Image" width="700">
+      <img src="C:\Users\dianet\Downloads\PTs\PT7CEBRERO-SWITCH#1.1.png" alt="Gallery Image" width="700">
+      <img src="C:\Users\dianet\Downloads\PTs\PT7CEBRERO-SWITCH#1.png" alt="Gallery Image" width="700">
+      <img src="C:\Users\dianet\Downloads\PTs\PT8CEBREROWDW.png" alt="Gallery Image" width="700">
+      <img src="C:\Users\dianet\Downloads\PTs\PT9YAPCEBREROLOOP.jpg" alt="Gallery Image" width="700">
+      <img src="C:\Users\dianet\Downloads\PTs\PT10CEBREROJSON.png" alt="Gallery Image" width="700">
+    </div>
+
+  </div>
+</div>
+
+    <!-- Add more blog-post divs here -->
+  </div>
+
+  <div class="container" id="contact">
+    <div class="blog-post">
+      <h2>Contact Me</h2>
+      <p>Email: <a href="mailto:yourname@email.com">lorainecebrero18@gmail.com</a></p>
+      <p>Facebook: <a href="https://www.facebook.com/loraine.cebrero" target="_blank">Loraine Cebrero</a></p>
+      <p>Phone no.: 09271809532</p>
+    </div>
+  </div>
+
+  <footer>
+    &copy; 2025 Raine's Blog. All rights reserved.
+  </footer>
+
+</body>
+</html>
